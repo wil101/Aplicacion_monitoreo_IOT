@@ -1,0 +1,24 @@
+{
+  "name": "iot-noise-monitor",
+  "version": "1.0.0",
+  "description": "Aplicación IoT para monitoreo de niveles de ruido con MQTT y visualización web",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node src/database/init.js"
+  },
+  "keywords": ["iot", "mqtt", "noise-monitor", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mqtt": "^5.3.0",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
